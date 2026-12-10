@@ -1,0 +1,12 @@
+{
+  "slug": "irvine-audit",
+  "nodeId": "irvine-audit",
+  "title": "Irvine spending audit",
+  "shortLabel": "Irvine audit",
+  "question": "Where does Irvine's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-irvine-audit",
+  "benchmarkToolsSha": null
+}
